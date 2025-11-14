@@ -1,0 +1,176 @@
+.equipment {
+  padding: 80px 0;
+}
+.equipment--item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  margin-bottom: 20px;
+  padding: 30px;
+  border-radius: 14px;
+  background-color: #f3f3f3;
+}
+@media (max-width: 991px) {
+  .equipment--item {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+.equipment--item-img {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+@media (max-width: 991px) {
+  .equipment--item-img {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+}
+.equipment--item-info div {
+  margin-bottom: 10px;
+}
+.equipment--item-info-title {
+  font-size: 30px;
+  font-weight: 800;
+}
+.equipment--item-info-equipment {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 400;
+  background-color: #a6192e;
+  text-align: center;
+  padding: 12px;
+  border-radius: 4px;
+}
+@media (max-width: 991px) {
+  .equipment--item-info-equipment {
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+  }
+}
+.equipment--item-info-options {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+}
+.equipment--item-info-option {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+@media (max-width: 991px) {
+  .equipment--item-info-option {
+    margin-right: 60px;
+  }
+}
+.equipment--item-info-ico {
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  padding: 8px;
+  border-radius: 4px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.equipment--item-button {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: space-evenly;
+      -ms-flex-pack: space-evenly;
+          justify-content: space-evenly;
+}
+@media (max-width: 991px) {
+  .equipment--item-button {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+  }
+}
+@media (max-width: 991px) {
+  .equipment--item-button a:not(:last-child) {
+    margin-right: 10px;
+  }
+}
+
+.filter-section {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  width: 100%;
+}
+@media (max-width: 991px) {
+  .filter-section {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
+
+.form-group {
+  width: inherit;
+  margin: 15px 0;
+  padding: 0 8px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-control {
+  font-family: 'Nunito Sans', system-ui;
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 2px solid #f3f3f3;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 4px;
+  outline: none;
+  background: url(../img/ico_select.png) 95% 50% no-repeat;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+}
+
+.filtered {
+  margin: 15px 0;
+}
+
+.filtered.hide {
+  display: none;
+}

@@ -1,0 +1,135 @@
+.offers {
+  margin-bottom: 80px;
+}
+
+.offer {
+  &--block {
+    display: flex;
+    @media (max-width: 991px) {
+      display: block;
+    }
+
+    & .offer--wrap {
+      width: 55%;
+      @media (max-width: 991px) {
+        width: 100%;
+      }
+
+      & select {
+        background: url(../img/ico_select.png) 95% 50% no-repeat;
+      }
+
+      & .label-agreement--text {
+        color: #000;
+      }
+    }
+
+    &.reverse {
+      flex-direction: row-reverse;
+
+      & .offer--wrap {
+        width: 45%;
+        @media (max-width: 991px) {
+          width: 100%;
+        }
+
+        & .menu-form input {
+          &::placeholder {
+            color: #000;
+            transition: 0.25s;
+          }
+        }
+      }
+
+      & .offer--wrap select {
+        margin-bottom: 10px;
+      }
+
+      & .offer--img {
+        width: 55%;
+        background: url(../img/tradein_img.jpg) 0 no-repeat;
+        background-size: cover;
+        @media (max-width: 991px) {
+          width: 100%;
+          height: 560px;
+        }
+      }
+
+      & .form-control {
+        border: 2px solid #000;
+      }
+    }
+
+    &-point {
+      display: flex;
+      align-items: center;
+
+      & div {
+        margin-bottom: 10px;
+      }
+
+      &-ico {
+        flex-shrink: 0;
+        background-color: #a6192e;
+        padding: 10px;
+        border-radius: 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 46px;
+        margin-right: 10px;
+      }
+
+      &-text {
+        font-size: 20px;
+        font-weight: 600;
+        padding-left: 15px;
+        @media (max-width: 1199px) {
+          font-size: 18px;
+        }
+
+        & span {
+          color: #a6192e;
+          font-weight: 900;
+          font-size: 24px;
+          @media (max-width: 1199px) {
+            font-size: 22px;
+          }
+        }
+      }
+    }
+  }
+
+  &--wrap {
+    background-color: #f3f3f3;
+    width: 55%;
+    padding: 30px;
+    @media (max-width: 991px) {
+      width: 100%;
+    }
+  }
+
+  &--img {
+    background: url(../img/credit_img.jpg) 0 no-repeat;
+    width: 45%;
+    background-size: cover;
+    @media (max-width: 991px) {
+      width: 100%;
+      height: 560px;
+    }
+  }
+}
+
+.trade-in--form-input {
+  font-family: 'Nunito Sans', system-ui;
+  display: block;
+  width: 100%;
+  padding: 20px;
+  background: transparent;
+  box-sizing: border-box;
+  border: 2px solid #000;
+  border-radius: 4px;
+  outline: none;
+  margin-bottom: 10px;
+  appearance: none;
+}

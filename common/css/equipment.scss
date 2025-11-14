@@ -1,0 +1,129 @@
+.equipment {
+  padding: 80px 0;
+
+  &--item {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    padding: 30px;
+    border-radius: 14px;
+    background-color: #f3f3f3;
+    @media (max-width: 991px) {
+      flex-direction: column;
+    }
+
+    &-img {
+      display: flex;
+      align-items: center;
+      @media (max-width: 991px) {
+        justify-content: center;
+      }
+    }
+
+    &-info {
+      & div {
+        margin-bottom: 10px;
+      }
+
+      &-title {
+        font-size: 30px;
+        font-weight: 800;
+      }
+
+      &-equipment {
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 400;
+        background-color: #a6192e;
+        text-align: center;
+        padding: 12px;
+        border-radius: 4px;
+        @media (max-width: 991px) {
+          width: max-content;
+        }
+      }
+
+      &-options {
+        display: flex;
+        justify-content: flex-start;
+      }
+
+      &-option {
+        display: flex;
+        align-items: center;
+        @media (max-width: 991px) {
+          margin-right: 60px;
+        }
+      }
+
+      &-ico {
+        flex-shrink: 0;
+        padding: 8px;
+        border-radius: 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+
+    &-button {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+
+      @media (max-width: 991px) {
+        flex-direction: row;
+      }
+    }
+
+    &-button a:not(:last-child) {
+      @media (max-width: 991px) {
+        margin-right: 10px;
+      }
+    }
+  }
+}
+
+.filter-section {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+
+  @media (max-width: 991px) {
+    flex-direction: column;
+  }
+}
+
+.form-group {
+  width: inherit;
+  margin: 15px 0;
+  padding: 0 8px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-control {
+  font-family: 'Nunito Sans', system-ui;
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 2px solid #f3f3f3;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 4px;
+  outline: none;
+  background: url(../img/ico_select.png) 95% 50% no-repeat;
+  appearance: none;
+}
+
+.filtered {
+  margin: 15px 0;
+}
+
+.filtered.hide {
+  display: none;
+}

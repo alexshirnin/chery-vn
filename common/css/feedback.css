@@ -1,0 +1,82 @@
+.menu-form {
+  color: #fff;
+  padding-bottom: 50px;
+}
+.menu-form .modal-input input {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+.menu-form .modal-input input:hover, .menu-form .modal-input input:focus {
+  border-color: #fff;
+}
+.menu-form .modal-input input::-webkit-input-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form .modal-input input:-ms-input-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form .modal-input input::-ms-input-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form .modal-input input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form .js-btn-submit.js-disabled:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  z-index: 10;
+}
+.menu-form.black {
+  color: #000000;
+  padding-bottom: 50px;
+}
+.menu-form.black .modal-input input {
+  color: #000000;
+  border-color: rgba(0, 0, 0, 0.5);
+}
+.menu-form.black .modal-input input:hover, .menu-form.black .modal-input input:focus {
+  border-color: #7e7e7e;
+}
+.menu-form.black .modal-input input::-webkit-input-placeholder {
+  color: rgba(0, 0, 0, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form.black .modal-input input:-ms-input-placeholder {
+  color: rgba(0, 0, 0, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form.black .modal-input input::-ms-input-placeholder {
+  color: rgba(0, 0, 0, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form.black .modal-input input::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+  -webkit-transition: 0.25s;
+  transition: 0.25s;
+}
+.menu-form.black .js-btn-submit.js-disabled:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  z-index: 10;
+}

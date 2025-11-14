@@ -1,0 +1,90 @@
+.menu-form {
+    color: #fff;
+    padding-bottom: 50px;
+    .modal-input input{
+        color: #fff;
+        border-color: rgba(255,255,255, 0.5);
+        &:hover,
+        &:focus{
+            border-color: #fff;
+        }
+        &::-webkit-input-placeholder {
+            color: rgba(255,255,255, 0.5);
+            -webkit-transition: 0.25s;
+            transition: 0.25s;
+        }
+        &:-ms-input-placeholder {
+            color: rgba(255,255,255, 0.5);
+            -webkit-transition: 0.25s;
+            transition: 0.25s;
+        }
+        &::-ms-input-placeholder {
+            color: rgba(255,255,255, 0.5);
+            -webkit-transition: 0.25s;
+            transition: 0.25s;
+        }
+        &::placeholder {
+            color: rgba(255,255,255, 0.5);
+            -webkit-transition: 0.25s;
+            transition: 0.25s;
+        }
+    }
+    .js-btn-submit.js-disabled {
+        &:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: transparent;
+            z-index: 10;
+        }
+    }
+
+    &.black {
+        color: #000000;
+        padding-bottom: 50px;
+        .modal-input input{
+            color: #000000;
+            border-color: rgba(0, 0, 0, 0.5);
+            &:hover,
+            &:focus{
+                border-color: #7e7e7e;
+            }
+            &::-webkit-input-placeholder {
+                color: rgba(0, 0, 0, 0.5);
+                -webkit-transition: 0.25s;
+                transition: 0.25s;
+            }
+            &:-ms-input-placeholder {
+                color: rgba(0, 0, 0, 0.5);
+                -webkit-transition: 0.25s;
+                transition: 0.25s;
+            }
+            &::-ms-input-placeholder {
+                color: rgba(0, 0, 0, 0.5);
+                -webkit-transition: 0.25s;
+                transition: 0.25s;
+            }
+            &::placeholder {
+                color: rgba(0, 0, 0, 0.5);
+                -webkit-transition: 0.25s;
+                transition: 0.25s;
+            }
+        }
+        .js-btn-submit.js-disabled {
+            &:before {
+                content: '';
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                background-color: transparent;
+                z-index: 10;
+            }
+        }
+    }
+}
+
